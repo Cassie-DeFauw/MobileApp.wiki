@@ -1,0 +1,6 @@
+# Homepage
+On the homepage, there isn't much for the user to interact with. There is a panel button that is meant to open a sidebar on the left with navigation to the two other pages of the site.
+# Favorite Books
+On this page, there is a bit more user interaction. The first thing that can be used it the filter option at the top that is meant to filter through the list of my favorite books. Under that is a checkbox that asks the user if they like to read. The user also has the option of entering three of there favorite books along with any recommendations they might have. They can then click the submit button which then puts an alert on the screen to show the user what books they entered for their favorites.
+# Favorite Movies
+This page is similar to the books page other than it does not have a filter option as the top contains a grid instead of a list. It does have a checkbox that the user can interact with that asks if they like to watch movies. There is also three text boxes where they can enter their favorite movies. There is also another textbox that asks if they have any recommendations. When the submit button is clicked, it displays an alert to the user showing what their favorite movies were that they entered.
